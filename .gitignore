@@ -1,6 +1,7 @@
 # CMake build directories
 **/build/
 **/build-asan/
+**/build-ubsan/
 **/build-ucrt/
 **/cmake-build-*/
 **/build-cmake/
